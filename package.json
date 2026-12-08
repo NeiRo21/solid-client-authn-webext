@@ -58,7 +58,7 @@
     "typescript": "^6.0.3"
   },
   "optionalDependencies": {
-    "@nx/nx-win32-x64-msvc": "^24.1.0",
+    "@nx/nx-win32-x64-msvc": "^24.1.1",
     "fsevents": "^2.3.2"
   },
   "engines": {
